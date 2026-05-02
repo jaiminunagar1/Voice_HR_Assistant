@@ -10,3 +10,7 @@ wheels/
 .venv
 .env
 myenv
+
+#logs
+logs/
+*.log
