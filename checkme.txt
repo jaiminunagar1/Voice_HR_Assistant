@@ -1,0 +1,28 @@
+1.Add the ORM obejct instead of SP or which one is  best
+2.What is enum
+3.validation (In the current system when we add the two record it is insterted) for the same user
+4.request and response model is work onfast API
+5.When the Record is update means when we update and then we try to cancle the interview the message No active interview found for this candidate.
+6.convert the check-availability point in to the get.(what if we pass the body in to the get request)
+7.NG rock service that use for the onvert the our local host backend server to the open for everyone so (Now ouer system is work as server)
+8.what is the meaning of CORS middleware and allow_origins=["*"]
+This means: allow requests from any domain.
+Example:
+http://localhost:3000
+https://yourfrontend.com
+⚠️ "*" is fine for development, but not safe for production.
+
+In production, you should specify exact domains:
+
+allow_origins=["http://localhost:3000", "https://myapp.com"]
+🔹 allow_credentials=True
+Allows sending cookies, authorization headers, or sessions.
+Example:
+Login sessions
+JWT tokens in cookies
+
+⚠️ Important rule:
+
+If allow_credentials=True, you should NOT use "*" in allow_origins in production (browser will block it).
+
+sessionmiddleware,JWT tokens

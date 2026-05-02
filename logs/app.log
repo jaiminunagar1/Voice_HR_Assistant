@@ -1,0 +1,127 @@
+2026-04-29 10:54:24,709 - app.App - INFO - ⏱️ engine initialized in 0.34 seconds
+2026-04-29 10:54:24,711 - app.App - INFO - database connection established successfully
+2026-04-29 10:54:25,010 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 10:54:25,010 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 10:54:25,011 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 10:54:25,014 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 10:55:38,484 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 10:55:38,484 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
+2026-04-29 11:23:17,772 - app.App - ERROR - ❌ Failed to initialize database connections: (pyodbc.OperationalError) ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Timeout error [258].  (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Unable to complete login process due to delay in login response (258)')
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-29 11:23:37,536 - app.App - ERROR - ❌ Failed to initialize database connections: (pyodbc.OperationalError) ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Timeout error [258].  (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Unable to complete login process due to delay in login response (258)')
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-29 11:23:49,953 - app.App - INFO - ⏱️ engine initialized in 6.01 seconds
+2026-04-29 11:23:49,954 - app.App - INFO - database connection established successfully
+2026-04-29 11:23:50,460 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 11:23:50,460 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 11:23:50,460 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 11:23:50,464 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 11:24:37,284 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 11:24:37,285 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
+2026-04-29 11:26:26,264 - app.App - INFO - ⏱️ engine initialized in 0.31 seconds
+2026-04-29 11:26:26,265 - app.App - INFO - database connection established successfully
+2026-04-29 11:26:26,764 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 11:26:26,765 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 11:26:26,765 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 11:26:26,769 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 11:28:34,886 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 11:28:34,887 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
+2026-04-29 11:30:27,623 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 11:30:27,623 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
+2026-04-29 11:30:31,799 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 19), 'Jaimin HR')
+2026-04-29 11:30:31,799 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 19), 'interviewer': 'Jaimin HR'}
+2026-04-29 11:30:54,667 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 20), 'Jaimin HR')
+2026-04-29 11:30:54,667 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 20), 'interviewer': 'Jaimin HR'}
+2026-04-29 11:31:51,623 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 11:31:51,624 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
+2026-04-29 11:32:04,409 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 19), 'Jaimin HR')
+2026-04-29 11:32:04,409 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 19), 'interviewer': 'Jaimin HR'}
+2026-04-29 11:32:15,446 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 20), 'Jaimin HR')
+2026-04-29 11:32:15,447 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 20), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:04:24,245 - app.App - ERROR - ❌ Failed to initialize database connections: (pyodbc.OperationalError) ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Timeout error [258].  (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Unable to complete login process due to delay in login response (258)')
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-29 12:05:37,729 - app.App - INFO - ⏱️ engine initialized in 0.49 seconds
+2026-04-29 12:05:37,729 - app.App - INFO - database connection established successfully
+2026-04-29 12:05:38,010 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 12:05:38,010 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 12:05:38,010 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 12:05:38,014 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 12:05:46,462 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 12:05:46,463 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:05:56,498 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 19), 'Jaimin HR')
+2026-04-29 12:05:56,500 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 19), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:10:07,274 - app.App - INFO - ⏱️ engine initialized in 0.30 seconds
+2026-04-29 12:10:07,276 - app.App - INFO - database connection established successfully
+2026-04-29 12:10:07,569 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 12:10:07,569 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 12:10:07,570 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 12:10:07,573 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 12:10:40,267 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 20), 'Jaimin HR')
+2026-04-29 12:10:40,268 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 20), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:12:46,592 - app.App - INFO - ⏱️ engine initialized in 0.65 seconds
+2026-04-29 12:12:46,593 - app.App - INFO - database connection established successfully
+2026-04-29 12:12:46,828 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 12:12:46,829 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 12:12:46,829 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 12:12:46,832 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 12:13:02,752 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 21), 'Jaimin HR')
+2026-04-29 12:13:02,753 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 21), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:17:34,382 - app.App - INFO - ⏱️ engine initialized in 2.57 seconds
+2026-04-29 12:17:34,384 - app.App - INFO - database connection established successfully
+2026-04-29 12:17:34,636 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 12:17:34,637 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 12:17:34,637 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 12:17:34,639 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 12:40:40,329 - app.App - ERROR - ❌ Failed to initialize database connections: (pyodbc.OperationalError) ('08001', '[08001] [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Timeout error [258].  (258) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Invalid connection string attribute (0); [08001] [Microsoft][ODBC Driver 17 for SQL Server]Unable to complete login process due to delay in login response (258)')
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-29 12:41:15,168 - app.App - INFO - ⏱️ engine initialized in 11.00 seconds
+2026-04-29 12:41:15,169 - app.App - INFO - database connection established successfully
+2026-04-29 12:41:15,419 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 12:41:15,419 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 12:41:15,419 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 12:41:15,422 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 12:41:18,890 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 22), 'Jaimin HR')
+2026-04-29 12:41:18,891 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 22), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:43:01,354 - routes.route - INFO - cancel_update_interview SP result: ('success', 'Interview cancelled successfully.', 'cancelled', 'Sairam Sandupatla', datetime.datetime(2026, 4, 22, 0, 0), None)
+2026-04-29 12:43:01,355 - routes.route - DEBUG - cancel_update_interview serialized data: {'status': 'success', 'message': 'Interview cancelled successfully.', 'action': 'cancelled', 'candidate_name': 'Sairam Sandupatla', 'old_time': datetime.datetime(2026, 4, 22, 0, 0), 'new_time': None}
+2026-04-29 12:43:03,280 - routes.route - INFO - cancel_update_interview SP result: ('error', 'No active interview found for this candidate.', None, None, None)
+2026-04-29 12:43:03,281 - routes.route - DEBUG - cancel_update_interview serialized data: {'status': 'error', 'message': 'No active interview found for this candidate.', 'old_time': None, 'new_time': None, 'action': None}
+2026-04-29 12:43:36,987 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 22), 'Jaimin HR')
+2026-04-29 12:43:36,988 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 22), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:43:47,032 - routes.route - INFO - cancel_update_interview SP result: ('success', 'Interview rescheduled successfully.', 'updated', 'Sairam Sandupatla', datetime.datetime(2026, 4, 22, 0, 0), datetime.date(2026, 4, 23))
+2026-04-29 12:43:47,033 - routes.route - DEBUG - cancel_update_interview serialized data: {'status': 'success', 'message': 'Interview rescheduled successfully.', 'action': 'updated', 'candidate_name': 'Sairam Sandupatla', 'old_time': datetime.datetime(2026, 4, 22, 0, 0), 'new_time': datetime.date(2026, 4, 23)}
+2026-04-29 12:45:57,412 - routes.route - INFO - cancel_update_interview SP result: ('error', 'No active interview found for this candidate.', None, None, None)
+2026-04-29 12:45:57,412 - routes.route - DEBUG - cancel_update_interview serialized data: {'status': 'error', 'message': 'No active interview found for this candidate.', 'old_time': None, 'new_time': None, 'action': None}
+2026-04-29 12:47:01,469 - routes.route - INFO - cancel_update_interview SP result: ('error', 'No active interview found for this candidate.', None, None, None)
+2026-04-29 12:47:01,469 - routes.route - DEBUG - cancel_update_interview serialized data: {'status': 'error', 'message': 'No active interview found for this candidate.', 'old_time': None, 'new_time': None, 'action': None}
+2026-04-29 12:47:05,645 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 22), 'Jaimin HR')
+2026-04-29 12:47:05,646 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 22), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:47:10,261 - routes.route - INFO - cancel_update_interview SP result: ('success', 'Interview cancelled successfully.', 'cancelled', 'Sairam Sandupatla', datetime.datetime(2026, 4, 22, 0, 0), None)
+2026-04-29 12:47:10,262 - routes.route - DEBUG - cancel_update_interview serialized data: {'status': 'success', 'message': 'Interview cancelled successfully.', 'action': 'cancelled', 'candidate_name': 'Sairam Sandupatla', 'old_time': datetime.datetime(2026, 4, 22, 0, 0), 'new_time': None}
+2026-04-29 12:49:52,232 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 22), 'Jaimin HR')
+2026-04-29 12:49:52,233 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 22), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:50:12,502 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 12:50:12,503 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:50:31,098 - routes.route - INFO - cancel_update_interview SP result: ('success', 'Interview rescheduled successfully.', 'updated', 'Sairam Sandupatla', datetime.datetime(2026, 4, 18, 0, 0), datetime.date(2026, 4, 27))
+2026-04-29 12:50:31,099 - routes.route - DEBUG - cancel_update_interview serialized data: {'status': 'success', 'message': 'Interview rescheduled successfully.', 'action': 'updated', 'candidate_name': 'Sairam Sandupatla', 'old_time': datetime.datetime(2026, 4, 18, 0, 0), 'new_time': datetime.date(2026, 4, 27)}
+2026-04-29 12:51:14,817 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 12:51:14,817 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
+2026-04-29 12:51:21,720 - routes.route - INFO - cancel_update_interview SP result: ('success', 'Interview cancelled successfully.', 'cancelled', 'Sairam Sandupatla', datetime.datetime(2026, 4, 18, 0, 0), None)
+2026-04-29 12:51:21,721 - routes.route - DEBUG - cancel_update_interview serialized data: {'status': 'success', 'message': 'Interview cancelled successfully.', 'action': 'cancelled', 'candidate_name': 'Sairam Sandupatla', 'old_time': datetime.datetime(2026, 4, 18, 0, 0), 'new_time': None}
+2026-04-29 12:52:19,128 - app.App - INFO - ⏱️ engine initialized in 0.34 seconds
+2026-04-29 12:52:19,129 - app.App - INFO - database connection established successfully
+2026-04-29 12:52:19,471 - __main__ - INFO - 🚀 Starting FastAPI server...
+2026-04-29 12:52:19,472 - __main__ - INFO - 📱 Open browser at: http://localhost:8000
+2026-04-29 12:52:19,472 - __main__ - INFO - 📚 API Docs at: http://localhost:8000/api/docs
+2026-04-29 12:52:19,474 - asyncio - DEBUG - Using proactor: IocpProactor
+2026-04-29 12:52:21,749 - routes.route - INFO - Received check_availability request for role: RoleEnum.data_engineer
+2026-04-29 12:52:21,788 - routes.route - INFO - check_availability SP returned 9 row(s)
+2026-04-29 12:52:21,788 - routes.route - DEBUG - check_availability first row: {'status': 'success', 'role': 'Data Engineer', 'available_slot': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR', 'duration_minutes': 60}
+2026-04-29 12:54:37,399 - routes.route - INFO - Received check_availability request for role: RoleEnum.data_engineer
+2026-04-29 12:54:37,434 - routes.route - INFO - check_availability SP returned 9 row(s)
+2026-04-29 12:54:37,435 - routes.route - DEBUG - check_availability first row: {'status': 'success', 'role': 'Data Engineer', 'available_slot': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR', 'duration_minutes': 60}
+2026-04-29 12:55:03,175 - routes.route - INFO - Received check_availability request for role: RoleEnum.data_engineer
+2026-04-29 12:55:03,209 - routes.route - INFO - check_availability SP returned 9 row(s)
+2026-04-29 12:55:03,210 - routes.route - DEBUG - check_availability first row: {'status': 'success', 'role': 'Data Engineer', 'available_slot': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR', 'duration_minutes': 60}
+2026-04-29 13:05:53,020 - routes.route - INFO - schedule_interview executed stored procedure result: ('success', 'Interview scheduled successfully', datetime.date(2026, 4, 18), 'Jaimin HR')
+2026-04-29 13:05:53,020 - routes.route - DEBUG - schedule_interview serialized data: {'status': 'success', 'message': 'Interview scheduled successfully', 'scheduled_time': datetime.date(2026, 4, 18), 'interviewer': 'Jaimin HR'}
